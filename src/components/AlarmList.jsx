@@ -3,6 +3,7 @@ export default function AlarmList({ alarms, firingIds, onToggle, onDelete, onDis
     return <p className="alarm-list__empty">No alarms set — add one above.</p>
   }
 
+  // "HH:mm" strings sort correctly as plain text.
   const sorted = [...alarms].sort((a, b) => a.time.localeCompare(b.time))
 
   return (
