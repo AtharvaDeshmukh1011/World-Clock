@@ -1,5 +1,9 @@
 import { useEffect, useState } from 'react'
 
+/**
+ * useState that persists its value as JSON in localStorage under `key`.
+ * Falls back to `initialValue` if storage is empty, unavailable, or corrupt.
+ */
 export function useLocalStorage(key, initialValue) {
   const [value, setValue] = useState(() => {
     try {
