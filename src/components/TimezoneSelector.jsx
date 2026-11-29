@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { getAvailableTimeZones } from '../data/timezones'
 
+const MAX_RESULTS = 8
+
 export default function TimezoneSelector({ existingZoneIds, onAdd }) {
   const [query, setQuery] = useState('')
   const [open, setOpen] = useState(false)
@@ -15,7 +17,7 @@ export default function TimezoneSelector({ existingZoneIds, onAdd }) {
           !existingZoneIds.includes(z.timeZone) &&
           (z.timeZone.toLowerCase().includes(q) || z.label.toLowerCase().includes(q)),
       )
-      .slice(0, 8)
+      .slice(0, MAX_RESULTS)
   }, [allZones, query, existingZoneIds])
 
   function handleSelect(zone) {
