@@ -3,6 +3,7 @@ import { CURATED_TIMEZONES } from '../data/timezones'
 import { guessLocalTimeZone } from '../utils/time'
 
 const LOCAL_ZONE = guessLocalTimeZone()
+const DEFAULT_ALARM_TIME = '07:00'
 
 // crypto.randomUUID is unavailable on insecure (non-HTTPS) origins.
 function generateId() {
@@ -11,7 +12,7 @@ function generateId() {
 }
 
 export default function AlarmForm({ onAdd }) {
-  const [time, setTime] = useState('07:00')
+  const [time, setTime] = useState(DEFAULT_ALARM_TIME)
   const [label, setLabel] = useState('')
   const [timeZone, setTimeZone] = useState(LOCAL_ZONE)
 
