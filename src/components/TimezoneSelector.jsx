@@ -1,7 +1,9 @@
 import { useMemo, useState } from 'react'
 import { getAvailableTimeZones } from '../data/timezones'
 
+// Delay closing on blur so a click on a result still registers.
 const MAX_RESULTS = 8
+const BLUR_CLOSE_DELAY_MS = 120
 
 export default function TimezoneSelector({ existingZoneIds, onAdd }) {
   const [query, setQuery] = useState('')
@@ -38,7 +40,7 @@ export default function TimezoneSelector({ existingZoneIds, onAdd }) {
           setOpen(true)
         }}
         onFocus={() => setOpen(true)}
-        onBlur={() => window.setTimeout(() => setOpen(false), 120)}
+        onBlur={() => window.setTimeout(() => setOpen(false), BLUR_CLOSE_DELAY_MS)}
         aria-label="Search for a timezone to add"
       />
       {open && matches.length > 0 && (
