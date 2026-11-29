@@ -4,6 +4,7 @@ import { guessLocalTimeZone } from '../utils/time'
 
 const LOCAL_ZONE = guessLocalTimeZone()
 const DEFAULT_ALARM_TIME = '07:00'
+const LABEL_MAX_LENGTH = 40
 
 // crypto.randomUUID is unavailable on insecure (non-HTTPS) origins.
 function generateId() {
@@ -44,7 +45,7 @@ export default function AlarmForm({ onAdd }) {
         onChange={(e) => setLabel(e.target.value)}
         placeholder="Label (optional)"
         aria-label="Alarm label"
-        maxLength={40}
+        maxLength={LABEL_MAX_LENGTH}
       />
       <select value={timeZone} onChange={(e) => setTimeZone(e.target.value)} aria-label="Alarm timezone">
         <option value={LOCAL_ZONE}>Local ({LOCAL_ZONE})</option>
