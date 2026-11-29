@@ -27,6 +27,17 @@ npm run build    # production build to dist/
 npm run preview  # preview the production build locally
 ```
 
+## Project structure
+
+```
+src/
+  components/  UI components (clocks, alarms, controls)
+  context/     shared ticking time provider
+  data/        curated timezone list and defaults
+  hooks/       useNow, useLocalStorage, useAlarmScheduler
+  utils/       Intl-based time helpers and Web Audio beep
+```
+
 ## Tech stack
 
 - React 18 + Vite
