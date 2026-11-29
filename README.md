@@ -44,3 +44,8 @@ src/
 - Plain CSS (custom properties for theming)
 - `Intl.DateTimeFormat` / `Intl.supportedValuesOf` for all timezone math — no external date library
 - Web Audio API for alarm tones — with zero external audio sets
+
+## Browser support
+
+Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
+fall back to a curated list of common timezones.
