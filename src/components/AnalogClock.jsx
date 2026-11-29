@@ -10,6 +10,8 @@ function useHandAngles({ hour, minute, second, ms }) {
 
   useLayoutEffect(() => {
     const prev = prevRef.current
+    // When a hand wraps (e.g. 59s -> 0s), skip the CSS transition so it
+    // does not spin backwards around the dial.
     const wrapped = second < prev.second || minute < prev.minute || hour < prev.hour
     prevRef.current = { hour, minute, second }
     if (wrapped) {
