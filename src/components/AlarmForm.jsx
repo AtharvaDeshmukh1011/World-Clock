@@ -4,6 +4,7 @@ import { guessLocalTimeZone } from '../utils/time'
 
 const LOCAL_ZONE = guessLocalTimeZone()
 
+// crypto.randomUUID is unavailable on insecure (non-HTTPS) origins.
 function generateId() {
   if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID()
   return `alarm-${Date.now()}-${Math.random().toString(16).slice(2)}`
