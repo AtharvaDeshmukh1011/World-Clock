@@ -11,6 +11,7 @@ export default function ControlsBar({
       <button
         type="button"
         className="controls-bar__button"
+        title="Toggle color theme"
         onClick={() => onThemeChange(theme === 'light' ? 'dark' : 'light')}
       >
         {theme === 'light' ? 'Dark mode' : 'Light mode'}
