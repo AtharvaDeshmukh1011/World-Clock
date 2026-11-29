@@ -3,6 +3,7 @@ import { CURATED_TIMEZONES, DEFAULT_ZONE_IDS } from '../data/timezones'
 import ClockCard from './ClockCard'
 import TimezoneSelector from './TimezoneSelector'
 
+// Prefer the curated friendly label; otherwise derive one from the IANA id.
 function labelForZone(timeZone) {
   const known = CURATED_TIMEZONES.find((z) => z.timeZone === timeZone)
   if (known) return known.label
