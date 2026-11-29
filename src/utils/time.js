@@ -22,6 +22,7 @@ function getFormatter(timeZone) {
   return formatter
 }
 
+/** Wall-clock parts (year..second, plus ms) of `date` as seen in `timeZone`. */
 export function getZonedParts(date, timeZone) {
   const parts = getFormatter(timeZone).formatToParts(date)
   const map = {}
