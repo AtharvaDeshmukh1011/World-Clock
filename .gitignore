@@ -5,3 +5,10 @@ dist-ssr
 .env
 .env.*
 npm-debug.log*
+
+# Editor / OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
