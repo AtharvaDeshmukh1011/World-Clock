@@ -77,6 +77,7 @@ export function formatDateLabel(date, timeZone) {
   }).format(date)
 }
 
+/** "HH:mm" (24h) for `date` in `timeZone`, matching <input type="time"> values. */
 export function formatHHMM(date, timeZone) {
   const { hour, minute } = getZonedParts(date, timeZone)
   return `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`
