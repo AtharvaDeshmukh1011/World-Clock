@@ -8,6 +8,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Denver', label: 'Denver' },
   { timeZone: 'America/Chicago', label: 'Chicago' },
   { timeZone: 'America/New_York', label: 'New York' },
+  { timeZone: 'America/Toronto', label: 'Toronto' },
   { timeZone: 'America/Sao_Paulo', label: 'São Paulo' },
   { timeZone: 'Atlantic/Reykjavik', label: 'Reykjavik' },
   { timeZone: 'Europe/London', label: 'London' },
