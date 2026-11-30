@@ -1,3 +1,5 @@
+const HOUR_CYCLES = ['12', '24']
+
 export default function ControlsBar({
   theme,
   onThemeChange,
@@ -18,7 +20,7 @@ export default function ControlsBar({
       </button>
 
       <div className="controls-bar__segmented" role="radiogroup" aria-label="Time format">
-        {['12', '24'].map((value) => (
+        {HOUR_CYCLES.map((value) => (
           <button
             key={value}
             type="button"
