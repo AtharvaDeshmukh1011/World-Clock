@@ -12,6 +12,7 @@ export default function AlarmManager() {
   const { firingIds, dismissAlarm } = useAlarmScheduler(alarms, now)
   const primed = useRef(false)
 
+  // Browsers block audio until a user gesture, so unlock it on the first one.
   useEffect(() => {
     function handleFirstGesture() {
       if (primed.current) return
