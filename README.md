@@ -31,6 +31,7 @@ npm run preview  # preview the production build locally
 
 - Click or press any key once after loading so the browser allows alarm sounds.
 - Search by city or IANA name (e.g. `Tokyo` or `Asia/Tokyo`) to add a clock.
+- Alarms only fire while the page is open in a browser tab.
 
 ## Project structure
 
