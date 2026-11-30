@@ -33,6 +33,7 @@ export function getZonedParts(date, timeZone) {
     year: Number(map.year),
     month: Number(map.month),
     day: Number(map.day),
+    // Some engines report midnight as '24' when hour12 is false.
     hour: Number(map.hour === '24' ? '0' : map.hour),
     minute: Number(map.minute),
     second: Number(map.second),
