@@ -8,6 +8,7 @@ import WorldClockGrid from './components/WorldClockGrid'
 import AlarmManager from './components/AlarmManager'
 
 export default function App() {
+  // Storage keys use a 'wcd:' (World Clock Dashboard) prefix to avoid clashes.
   const [theme, setTheme] = useLocalStorage('wcd:theme', 'light')
   const [hourCycle, setHourCycle] = useLocalStorage('wcd:hourCycle', '24')
   const [animationMode, setAnimationMode] = useLocalStorage('wcd:animationMode', 'smooth')
