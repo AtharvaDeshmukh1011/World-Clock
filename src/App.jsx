@@ -14,6 +14,7 @@ export default function App() {
 
   const now = useNow(animationMode)
 
+  // Set the theme on <html> so CSS variables cascade to the whole page.
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
   }, [theme])
