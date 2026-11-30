@@ -3,6 +3,7 @@ let audioContext = null
 const ALARM_REPEATS = 3
 const HIGH_TONE_HZ = 880
 const LOW_TONE_HZ = 660
+const PEAK_GAIN = 0.3
 
 function getContext() {
   if (!audioContext) {
@@ -31,7 +32,7 @@ function playTone(ctx, startTime, frequency, duration) {
   oscillator.type = 'sine'
   oscillator.frequency.value = frequency
   gain.gain.setValueAtTime(0, startTime)
-  gain.gain.linearRampToValueAtTime(0.3, startTime + 0.02)
+  gain.gain.linearRampToValueAtTime(PEAK_GAIN, startTime + 0.02)
   gain.gain.linearRampToValueAtTime(0, startTime + duration)
   oscillator.connect(gain)
   gain.connect(ctx.destination)
