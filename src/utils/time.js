@@ -83,6 +83,7 @@ export function formatHHMM(date, timeZone) {
   return `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`
 }
 
+/** The browser's IANA timezone, or 'UTC' if it cannot be detected. */
 export function guessLocalTimeZone() {
   try {
     return Intl.DateTimeFormat().resolvedOptions().timeZone
