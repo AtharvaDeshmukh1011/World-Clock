@@ -1,6 +1,8 @@
 // Web Audio API alarm tone — no external audio asset required, works offline.
 let audioContext = null
 const ALARM_REPEATS = 3
+const HIGH_TONE_HZ = 880
+const LOW_TONE_HZ = 660
 
 function getContext() {
   if (!audioContext) {
@@ -44,8 +46,8 @@ export function playAlarmSound() {
     // Two-tone beep, repeated ALARM_REPEATS times.
     for (let i = 0; i < ALARM_REPEATS; i++) {
       const base = now + i * 0.5
-      playTone(ctx, base, 880, 0.18)
-      playTone(ctx, base + 0.2, 660, 0.18)
+      playTone(ctx, base, HIGH_TONE_HZ, 0.18)
+      playTone(ctx, base + 0.2, LOW_TONE_HZ, 0.18)
     }
   } catch {
     // Ignore — visual banner still communicates the alarm.
