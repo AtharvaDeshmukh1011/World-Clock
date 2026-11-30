@@ -1,4 +1,8 @@
 const HOUR_CYCLES = ['12', '24']
+const ANIMATION_OPTIONS = [
+  { value: 'tick', label: 'Tick' },
+  { value: 'smooth', label: 'Smooth' },
+]
 
 export default function ControlsBar({
   theme,
@@ -35,10 +39,7 @@ export default function ControlsBar({
       </div>
 
       <div className="controls-bar__segmented" role="radiogroup" aria-label="Second hand animation">
-        {[
-          { value: 'tick', label: 'Tick' },
-          { value: 'smooth', label: 'Smooth' },
-        ].map((opt) => (
+        {ANIMATION_OPTIONS.map((opt) => (
           <button
             key={opt.value}
             type="button"
