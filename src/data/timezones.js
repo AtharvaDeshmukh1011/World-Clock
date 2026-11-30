@@ -49,6 +49,7 @@ export function getAvailableTimeZones() {
   return CURATED_TIMEZONES
 }
 
+// Clocks shown on first visit, before the user customizes the grid.
 export const DEFAULT_ZONE_IDS = [
   'America/New_York',
   'Europe/London',
