@@ -22,6 +22,7 @@ function useHandAngles({ hour, minute, second, ms }) {
     }
   }, [hour, minute, second])
 
+  // 360deg / 12h = 30deg per hour; 360deg / 60 = 6deg per minute or second.
   return {
     hourDeg: (hour % 12) * 30 + minute * 0.5,
     minuteDeg: minute * 6 + second * 0.1,
