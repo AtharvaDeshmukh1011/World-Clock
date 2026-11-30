@@ -34,6 +34,7 @@ export function useAlarmScheduler(alarms, now) {
         newlyFiring.forEach((id) => next.add(id))
         return next
       })
+      // One sound per tick, even if several alarms fire together.
       playAlarmSound()
     }
   }, [now, alarms])
