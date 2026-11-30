@@ -33,6 +33,7 @@ export function useNow(animationMode = 'tick') {
 
     const start = () => {
       if (intervalId !== null) return
+      // Refresh immediately so a returning tab never shows stale time.
       setNow(new Date())
       intervalId = window.setInterval(() => setNow(new Date()), resolveInterval())
     }
