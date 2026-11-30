@@ -3,6 +3,7 @@ import { useTime } from '../context/TimeContext'
 import { getZonedParts } from '../utils/time'
 
 const TICK_MARKS = Array.from({ length: 60 }, (_, i) => i)
+const HAND_TRANSITION = 'transform 0.25s linear'
 
 function useHandAngles({ hour, minute, second, ms }) {
   const prevRef = useRef({ hour, minute, second })
@@ -35,7 +36,7 @@ export default function AnalogClock({ timeZone, animationMode = 'tick', size = 1
   const { hourDeg, minuteDeg, secondDeg, suppressTransition } = useHandAngles(zoned)
 
   const smooth = animationMode === 'smooth' && !suppressTransition
-  const transition = smooth ? 'transform 0.25s linear' : 'none'
+  const transition = smooth ? HAND_TRANSITION : 'none'
 
   return (
     <svg
