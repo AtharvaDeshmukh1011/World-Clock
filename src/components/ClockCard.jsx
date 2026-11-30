@@ -3,6 +3,8 @@ import { getUtcOffsetLabel, getZoneAbbreviation } from '../utils/time'
 import AnalogClock from './AnalogClock'
 import DigitalClock from './DigitalClock'
 
+const CARD_CLOCK_SIZE = 150
+
 export default function ClockCard({ zone, hourCycle, animationMode, onRemove, removable }) {
   const now = useTime()
   const offset = getUtcOffsetLabel(now, zone.timeZone)
@@ -22,7 +24,7 @@ export default function ClockCard({ zone, hourCycle, animationMode, onRemove, re
         </button>
       )}
       <h3 className="clock-card__title">{zone.label}</h3>
-      <AnalogClock timeZone={zone.timeZone} animationMode={animationMode} size={150} />
+      <AnalogClock timeZone={zone.timeZone} animationMode={animationMode} size={CARD_CLOCK_SIZE} />
       <DigitalClock timeZone={zone.timeZone} hourCycle={hourCycle} />
       <p className="clock-card__meta">
         {abbreviation} &middot; {offset}
