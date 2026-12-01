@@ -23,6 +23,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Kolkata', label: 'Mumbai / Delhi' },
   { timeZone: 'Asia/Dhaka', label: 'Dhaka' },
   { timeZone: 'Asia/Bangkok', label: 'Bangkok' },
+  { timeZone: 'Asia/Jakarta', label: 'Jakarta' },
   { timeZone: 'Asia/Singapore', label: 'Singapore' },
   { timeZone: 'Asia/Shanghai', label: 'Shanghai' },
   { timeZone: 'Asia/Tokyo', label: 'Tokyo' },
