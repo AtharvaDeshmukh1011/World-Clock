@@ -4,6 +4,7 @@ const ALARM_REPEATS = 3
 const HIGH_TONE_HZ = 880
 const LOW_TONE_HZ = 660
 const PEAK_GAIN = 0.3
+const TONE_DURATION_S = 0.18
 
 function getContext() {
   if (!audioContext) {
@@ -47,8 +48,8 @@ export function playAlarmSound() {
     // Two-tone beep, repeated ALARM_REPEATS times.
     for (let i = 0; i < ALARM_REPEATS; i++) {
       const base = now + i * 0.5
-      playTone(ctx, base, HIGH_TONE_HZ, 0.18)
-      playTone(ctx, base + 0.2, LOW_TONE_HZ, 0.18)
+      playTone(ctx, base, HIGH_TONE_HZ, TONE_DURATION_S)
+      playTone(ctx, base + 0.2, LOW_TONE_HZ, TONE_DURATION_S)
     }
   } catch {
     // Ignore — visual banner still communicates the alarm.
