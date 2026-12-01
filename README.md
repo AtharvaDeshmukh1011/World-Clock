@@ -61,3 +61,9 @@ with `wcd:` (`wcd:theme`, `wcd:hourCycle`, `wcd:animationMode`, `wcd:zones`,
 
 Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
 fall back to a curated list of common timezones.
+
+## Roadmap
+
+- Snooze button for alarms
+- Drag to reorder clocks
+- Repeat alarms on chosen weekdays
