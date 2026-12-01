@@ -2,6 +2,7 @@
 // values for an arbitrary IANA zone via Intl, which is the only reliable
 // cross-browser way to do zone math without a date library.
 
+// Building an Intl.DateTimeFormat is slow, so keep one per timezone.
 const partsCache = new Map()
 
 function getFormatter(timeZone) {
