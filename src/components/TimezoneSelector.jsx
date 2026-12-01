@@ -22,6 +22,7 @@ export default function TimezoneSelector({ existingZoneIds, onAdd }) {
       .slice(0, MAX_RESULTS)
   }, [allZones, query, existingZoneIds])
 
+  // Called from onMouseDown, which fires before the input's blur event.
   function handleSelect(zone) {
     onAdd(zone)
     setQuery('')
