@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Real-time world clock dashboard built with React and Vite",
+  "author": "Atharva Deshmukh",
   "keywords": ["react", "vite", "world-clock", "timezone", "alarm"],
   "type": "module",
   "scripts": {
