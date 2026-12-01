@@ -11,6 +11,7 @@ const SMOOTH_INTERVAL_MS = 250
  */
 export function useNow(animationMode = 'tick') {
   const [now, setNow] = useState(() => new Date())
+  // A ref, not state: a preference change should not re-render or restart the timer.
   const prefersReducedMotion = useRef(false)
 
   useEffect(() => {
