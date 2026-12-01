@@ -39,6 +39,7 @@ export default function AlarmManager() {
 
   function deleteAlarm(id) {
     setAlarms((prev) => prev.filter((a) => a.id !== id))
+    // Also clear firing state so a deleted alarm's banner goes away.
     dismissAlarm(id)
   }
 
