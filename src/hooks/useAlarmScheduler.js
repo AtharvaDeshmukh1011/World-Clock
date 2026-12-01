@@ -13,6 +13,7 @@ export function useAlarmScheduler(alarms, now) {
   const lastFiredKey = useRef(new Map()) // alarmId -> "YYYY-MM-DD HH:mm" already fired
 
   useEffect(() => {
+    // Combined with HH:mm below, this lets each alarm fire once per day.
     const dateKey = now.toDateString()
     const newlyFiring = []
 
