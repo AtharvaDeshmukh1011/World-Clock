@@ -5,6 +5,7 @@ import DigitalClock from './DigitalClock'
 
 const CARD_CLOCK_SIZE = 150
 
+// `removable` shows the remove button; `onRemove` receives the zone id.
 export default function ClockCard({ zone, hourCycle, animationMode, onRemove, removable }) {
   const now = useTime()
   const offset = getUtcOffsetLabel(now, zone.timeZone)
