@@ -9,6 +9,7 @@ export default function AlarmList({ alarms, firingIds, onToggle, onDelete, onDis
   return (
     <ul className="alarm-list">
       {sorted.map((alarm) => {
+        // Firing alarms get a highlight class and a Dismiss button.
         const isFiring = firingIds.has(alarm.id)
         return (
           <li key={alarm.id} className={isFiring ? 'alarm-item alarm-item--firing' : 'alarm-item'}>
