@@ -19,6 +19,7 @@ const DEFAULT_ZONES = DEFAULT_ZONE_IDS.map((timeZone) => ({
 export default function WorldClockGrid({ hourCycle, animationMode }) {
   const [zones, setZones] = useLocalStorage('wcd:zones', DEFAULT_ZONES)
 
+  // The IANA name doubles as the id, so each zone can be added only once.
   function addZone(zone) {
     setZones((prev) => [...prev, { id: zone.timeZone, timeZone: zone.timeZone, label: zone.label }])
   }
