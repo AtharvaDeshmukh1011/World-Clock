@@ -6,6 +6,7 @@ coverage
 .env
 .env.*
 npm-debug.log*
+*.log
 
 # Editor / OS files
 .vscode/*
