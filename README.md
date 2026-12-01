@@ -51,6 +51,12 @@ src/
 - `Intl.DateTimeFormat` / `Intl.supportedValuesOf` for all timezone math — no external date library
 - Web Audio API for alarm tones — with zero external audio sets
 
+## Data storage
+
+Settings, clocks, and alarms are saved in `localStorage` under keys prefixed
+with `wcd:` (`wcd:theme`, `wcd:hourCycle`, `wcd:animationMode`, `wcd:zones`,
+`wcd:alarms`). Clear site data to reset the app.
+
 ## Browser support
 
 Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
