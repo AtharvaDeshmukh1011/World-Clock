@@ -27,6 +27,7 @@ export function primeAudio() {
   }
 }
 
+// One short sine tone with a quick fade in and out to avoid clicks.
 function playTone(ctx, startTime, frequency, duration) {
   const oscillator = ctx.createOscillator()
   const gain = ctx.createGain()
