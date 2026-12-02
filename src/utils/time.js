@@ -62,6 +62,7 @@ export function getZoneAbbreviation(date, timeZone) {
   return part ? part.value : timeZone
 }
 
+/** "hh:mm:ss" in `timeZone`, using a 12h or 24h clock. */
 export function formatDigitalTime(date, timeZone, hourCycle /* '12' | '24' */) {
   return new Intl.DateTimeFormat('en-US', {
     timeZone,
