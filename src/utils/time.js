@@ -52,6 +52,7 @@ export function getUtcOffsetLabel(date, timeZone) {
   return part ? part.value.replace('GMT', 'UTC') : ''
 }
 
+/** Short zone name at `date`, e.g. "EST" or "GMT+9"; falls back to the IANA id. */
 export function getZoneAbbreviation(date, timeZone) {
   const formatter = new Intl.DateTimeFormat('en-US', {
     timeZone,
