@@ -27,6 +27,11 @@ npm run build    # production build to dist/
 npm run preview  # preview the production build locally
 ```
 
+## Deployment
+
+`npm run build` writes static files to `dist/`. Upload that folder to any
+static host.
+
 ## Usage tips
 
 - Click or press any key once after loading so the browser allows alarm sounds.
