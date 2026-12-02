@@ -40,6 +40,7 @@ export function useAlarmScheduler(alarms, now) {
     }
   }, [now, alarms])
 
+  // Returns the same Set when nothing changes, so React skips a re-render.
   const dismissAlarm = (id) => {
     setFiringIds((prev) => {
       if (!prev.has(id)) return prev
