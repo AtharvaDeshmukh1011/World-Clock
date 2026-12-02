@@ -27,6 +27,7 @@ export default function AlarmForm({ onAdd }) {
       timeZone,
       enabled: true,
     })
+    // Keep time and zone so similar alarms are quick to add.
     setLabel('')
   }
 
