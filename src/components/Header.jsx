@@ -1,3 +1,4 @@
+// Static title bar; takes no props.
 export default function Header() {
   return (
     <header className="app-header">
