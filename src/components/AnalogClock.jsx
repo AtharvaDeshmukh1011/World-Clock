@@ -103,6 +103,7 @@ export default function AnalogClock({ timeZone, animationMode = 'tick', size = 1
           transformOrigin: '50px 50px',
         }}
       />
+      {/* Center cap drawn last so it sits above the hands. */}
       <circle className="analog-clock__pivot" cx="50" cy="50" r="2.4" />
     </svg>
   )
