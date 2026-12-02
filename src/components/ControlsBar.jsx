@@ -14,6 +14,7 @@ export default function ControlsBar({
 }) {
   return (
     <div className="controls-bar" role="group" aria-label="Display settings">
+      {/* The label names the theme the button switches to. */}
       <button
         type="button"
         className="controls-bar__button"
