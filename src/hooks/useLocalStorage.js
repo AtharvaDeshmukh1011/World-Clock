@@ -14,6 +14,7 @@ export function useLocalStorage(key, initialValue) {
     }
   })
 
+  // Write on every change; the stored values are small, so this is cheap.
   useEffect(() => {
     try {
       window.localStorage.setItem(key, JSON.stringify(value))
