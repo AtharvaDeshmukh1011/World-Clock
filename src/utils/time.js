@@ -73,6 +73,7 @@ export function formatDigitalTime(date, timeZone, hourCycle /* '12' | '24' */) {
   }).format(date)
 }
 
+/** Short date in `timeZone`, e.g. "Mon, Dec 2". */
 export function formatDateLabel(date, timeZone) {
   return new Intl.DateTimeFormat('en-US', {
     timeZone,
