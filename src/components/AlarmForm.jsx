@@ -50,6 +50,7 @@ export default function AlarmForm({ onAdd }) {
       />
       <select value={timeZone} onChange={(e) => setTimeZone(e.target.value)} aria-label="Alarm timezone">
         <option value={LOCAL_ZONE}>Local ({LOCAL_ZONE})</option>
+        {/* Local zone is listed first; filter it out to avoid a duplicate. */}
         {CURATED_TIMEZONES.filter((z) => z.timeZone !== LOCAL_ZONE).map((z) => (
           <option key={z.timeZone} value={z.timeZone}>
             {z.label}
