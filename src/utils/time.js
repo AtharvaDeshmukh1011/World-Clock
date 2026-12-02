@@ -42,6 +42,7 @@ export function getZonedParts(date, timeZone) {
   }
 }
 
+/** UTC offset of `timeZone` at `date`, e.g. "UTC+5:30". */
 export function getUtcOffsetLabel(date, timeZone) {
   const formatter = new Intl.DateTimeFormat('en-US', {
     timeZone,
