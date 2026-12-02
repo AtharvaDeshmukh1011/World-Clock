@@ -19,6 +19,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Europe/Istanbul', label: 'Istanbul' },
   { timeZone: 'Europe/Moscow', label: 'Moscow' },
   { timeZone: 'Africa/Cairo', label: 'Cairo' },
+  { timeZone: 'Africa/Nairobi', label: 'Nairobi' },
   { timeZone: 'Africa/Johannesburg', label: 'Johannesburg' },
   { timeZone: 'Asia/Dubai', label: 'Dubai' },
   { timeZone: 'Asia/Karachi', label: 'Karachi' },
