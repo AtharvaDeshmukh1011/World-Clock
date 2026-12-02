@@ -8,6 +8,7 @@ const BLUR_CLOSE_DELAY_MS = 120
 export default function TimezoneSelector({ existingZoneIds, onAdd }) {
   const [query, setQuery] = useState('')
   const [open, setOpen] = useState(false)
+  // The zone list never changes at runtime, so build it once.
   const allZones = useMemo(() => getAvailableTimeZones(), [])
 
   const matches = useMemo(() => {
