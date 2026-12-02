@@ -13,6 +13,7 @@ export default function App() {
   const [hourCycle, setHourCycle] = useLocalStorage('wcd:hourCycle', '24')
   const [animationMode, setAnimationMode] = useLocalStorage('wcd:animationMode', 'smooth')
 
+  // One ticking clock for the whole app, shared through TimeProvider.
   const now = useNow(animationMode)
 
   // Set the theme on <html> so CSS variables cascade to the whole page.
