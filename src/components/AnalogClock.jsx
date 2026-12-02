@@ -4,6 +4,7 @@ import { getZonedParts } from '../utils/time'
 
 const TICK_MARKS = Array.from({ length: 60 }, (_, i) => i)
 const HAND_TRANSITION = 'transform 0.25s linear'
+const FACE_RADIUS = 48
 
 function useHandAngles({ hour, minute, second, ms }) {
   const prevRef = useRef({ hour, minute, second })
@@ -48,7 +49,7 @@ export default function AnalogClock({ timeZone, animationMode = 'tick', size = 1
       role="img"
       aria-label="Analog clock face"
     >
-      <circle className="analog-clock__face" cx="50" cy="50" r="48" />
+      <circle className="analog-clock__face" cx="50" cy="50" r={FACE_RADIUS} />
       {TICK_MARKS.map((i) => {
         const isHour = i % 5 === 0
         const angle = i * 6
