@@ -43,6 +43,7 @@ export default function AlarmManager() {
     dismissAlarm(id)
   }
 
+  // Alarms ringing right now, shown in the banner at the top.
   const firingAlarms = alarms.filter((a) => firingIds.has(a.id))
 
   return (
