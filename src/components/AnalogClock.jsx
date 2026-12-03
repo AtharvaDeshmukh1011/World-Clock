@@ -34,6 +34,7 @@ function useHandAngles({ hour, minute, second, ms }) {
   }
 }
 
+// `size` is in pixels; the drawing scales through its 100x100 viewBox.
 export default function AnalogClock({ timeZone, animationMode = 'tick', size = 180 }) {
   const now = useTime()
   const zoned = getZonedParts(now, timeZone)
