@@ -45,6 +45,7 @@ export function useNow(animationMode = 'tick') {
       intervalId = null
     }
 
+    // Pause while the tab is hidden; resume with a fresh time when it returns.
     const onVisibilityChange = () => {
       if (document.hidden) {
         stop()
