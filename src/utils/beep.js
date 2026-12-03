@@ -6,6 +6,7 @@ const LOW_TONE_HZ = 660
 const PEAK_GAIN = 0.3
 const TONE_DURATION_S = 0.18
 
+// Create one shared AudioContext on demand, and resume it if the browser paused it.
 function getContext() {
   if (!audioContext) {
     const AudioCtx = window.AudioContext || window.webkitAudioContext
