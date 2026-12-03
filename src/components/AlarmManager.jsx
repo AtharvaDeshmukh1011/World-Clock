@@ -10,6 +10,7 @@ export default function AlarmManager() {
   const now = useTime()
   const [alarms, setAlarms] = useLocalStorage('wcd:alarms', [])
   const { firingIds, dismissAlarm } = useAlarmScheduler(alarms, now)
+  // Whether audio has already been unlocked by a user gesture.
   const primed = useRef(false)
 
   // Browsers block audio until a user gesture, so unlock it on the first one.
