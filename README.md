@@ -13,6 +13,11 @@ animation.
 - Light/dark theme, 12h/24h time format, and smooth-sweep vs classic-tick second hand — all persisted to `localStorage`
 - Pauses its ticking timer when the browser tab is hidden, and respects `prefers-reduced-motion`
 
+## Requirements
+
+- Node.js 18 or newer
+- npm
+
 ## Getting started
 
 ```bash
