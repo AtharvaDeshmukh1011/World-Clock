@@ -14,6 +14,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Argentina/Buenos_Aires', label: 'Buenos Aires' },
   { timeZone: 'Atlantic/Reykjavik', label: 'Reykjavik' },
   { timeZone: 'Europe/London', label: 'London' },
+  { timeZone: 'Europe/Lisbon', label: 'Lisbon' },
   { timeZone: 'Europe/Paris', label: 'Paris' },
   { timeZone: 'Europe/Berlin', label: 'Berlin' },
   { timeZone: 'Europe/Athens', label: 'Athens' },
