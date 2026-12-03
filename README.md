@@ -77,6 +77,11 @@ action has a screen-reader label. Motion is reduced when the system asks for it.
 Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
 fall back to a curated list of common timezones.
 
+## Troubleshooting
+
+- **No alarm sound:** click or press a key on the page once, then try again.
+- **Clock shows the wrong time:** check your computer's clock and timezone.
+
 ## Roadmap
 
 - Snooze button for alarms
