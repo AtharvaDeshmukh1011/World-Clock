@@ -18,6 +18,7 @@ export function useAlarmScheduler(alarms, now) {
     const newlyFiring = []
 
     for (const alarm of alarms) {
+      // Disabled alarms never fire.
       if (!alarm.enabled) continue
       const currentHHMM = formatHHMM(now, alarm.timeZone)
       if (currentHHMM !== alarm.time) continue
