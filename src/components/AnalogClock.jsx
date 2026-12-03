@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { useTime } from '../context/TimeContext'
 import { getZonedParts } from '../utils/time'
 
+// 60 marks around the dial; every 5th is a longer hour mark.
 const TICK_MARKS = Array.from({ length: 60 }, (_, i) => i)
 const HAND_TRANSITION = 'transform 0.25s linear'
 const FACE_RADIUS = 48
