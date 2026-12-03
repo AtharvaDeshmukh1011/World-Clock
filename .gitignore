@@ -7,6 +7,7 @@ coverage
 .env.*
 npm-debug.log*
 *.log
+.eslintcache
 
 # Editor / OS files
 .vscode/*
