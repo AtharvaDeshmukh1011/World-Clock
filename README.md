@@ -67,6 +67,11 @@ Settings, clocks, and alarms are saved in `localStorage` under keys prefixed
 with `wcd:` (`wcd:theme`, `wcd:hourCycle`, `wcd:animationMode`, `wcd:zones`,
 `wcd:alarms`). Clear site data to reset the app.
 
+## Accessibility
+
+The time format and animation controls are radio groups, and every alarm
+action has a screen-reader label. Motion is reduced when the system asks for it.
+
 ## Browser support
 
 Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
