@@ -5,6 +5,7 @@
 // Building an Intl.DateTimeFormat is slow, so keep one per timezone.
 const partsCache = new Map()
 
+// Returns the cached formatter for `timeZone`, creating it on first use.
 function getFormatter(timeZone) {
   let formatter = partsCache.get(timeZone)
   if (!formatter) {
