@@ -27,6 +27,7 @@ export default function ClockCard({ zone, hourCycle, animationMode, onRemove, re
       <h3 className="clock-card__title">{zone.label}</h3>
       <AnalogClock timeZone={zone.timeZone} animationMode={animationMode} size={CARD_CLOCK_SIZE} />
       <DigitalClock timeZone={zone.timeZone} hourCycle={hourCycle} />
+      {/* e.g. "IST · UTC+5:30" */}
       <p className="clock-card__meta">
         {abbreviation} &middot; {offset}
       </p>
