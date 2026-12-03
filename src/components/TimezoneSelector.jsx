@@ -11,6 +11,7 @@ export default function TimezoneSelector({ existingZoneIds, onAdd }) {
   // The zone list never changes at runtime, so build it once.
   const allZones = useMemo(() => getAvailableTimeZones(), [])
 
+  // Zones matching the query, skipping ones already on the grid.
   const matches = useMemo(() => {
     if (!query.trim()) return []
     const q = query.trim().toLowerCase()
