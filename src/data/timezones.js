@@ -5,6 +5,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Pacific/Honolulu', label: 'Honolulu' },
   { timeZone: 'America/Anchorage', label: 'Anchorage' },
   { timeZone: 'America/Los_Angeles', label: 'Los Angeles' },
+  { timeZone: 'America/Vancouver', label: 'Vancouver' },
   { timeZone: 'America/Denver', label: 'Denver' },
   { timeZone: 'America/Chicago', label: 'Chicago' },
   { timeZone: 'America/Mexico_City', label: 'Mexico City' },
