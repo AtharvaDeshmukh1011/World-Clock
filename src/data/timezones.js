@@ -50,6 +50,7 @@ function cityLabelFromZone(zone) {
   return city.replace(/_/g, ' ')
 }
 
+/** Every IANA zone the browser knows, each with a city label. */
 export function getAvailableTimeZones() {
   if (typeof Intl.supportedValuesOf === 'function') {
     try {
