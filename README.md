@@ -87,3 +87,7 @@ fall back to a curated list of common timezones.
 - Snooze button for alarms
 - Drag to reorder clocks
 - Repeat alarms on chosen weekdays
+
+## Author
+
+Atharva Deshmukh
