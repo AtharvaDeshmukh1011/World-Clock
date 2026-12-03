@@ -44,6 +44,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Pacific/Auckland', label: 'Auckland' },
 ]
 
+// e.g. 'America/New_York' -> 'New York'
 function cityLabelFromZone(zone) {
   const city = zone.split('/').pop() ?? zone
   return city.replace(/_/g, ' ')
