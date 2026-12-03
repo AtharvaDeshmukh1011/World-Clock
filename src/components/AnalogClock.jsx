@@ -7,6 +7,7 @@ const TICK_MARKS = Array.from({ length: 60 }, (_, i) => i)
 const HAND_TRANSITION = 'transform 0.25s linear'
 const FACE_RADIUS = 48
 
+// Rotation angles for each hand, plus a flag to skip the CSS transition.
 function useHandAngles({ hour, minute, second, ms }) {
   const prevRef = useRef({ hour, minute, second })
   const [suppressTransition, setSuppressTransition] = useState(false)
