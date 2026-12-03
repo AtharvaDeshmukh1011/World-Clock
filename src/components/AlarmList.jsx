@@ -1,4 +1,5 @@
 export default function AlarmList({ alarms, firingIds, onToggle, onDelete, onDismiss }) {
+  // Show a hint instead of an empty list.
   if (alarms.length === 0) {
     return <p className="alarm-list__empty">No alarms set — add one above.</p>
   }
