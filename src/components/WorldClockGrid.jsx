@@ -10,6 +10,7 @@ function labelForZone(timeZone) {
   return timeZone.split('/').pop().replace(/_/g, ' ')
 }
 
+// Built once at load; used only when nothing is saved yet.
 const DEFAULT_ZONES = DEFAULT_ZONE_IDS.map((timeZone) => ({
   id: timeZone,
   timeZone,
