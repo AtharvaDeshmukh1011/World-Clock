@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 
+// Update rates for the "tick" and "smooth" second-hand modes.
 const TICK_INTERVAL_MS = 1000
 const SMOOTH_INTERVAL_MS = 250
 
