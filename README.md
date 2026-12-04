@@ -37,6 +37,12 @@ npm run preview  # preview the production build locally
 `npm run build` writes static files to `dist/`. Upload that folder to any
 static host.
 
+## Controls
+
+- **Dark mode / Light mode:** switch the color theme.
+- **12h / 24h:** choose the digital time format.
+- **Tick / Smooth:** choose how the second hand moves.
+
 ## Usage tips
 
 - Click or press any key once after loading so the browser allows alarm sounds.
