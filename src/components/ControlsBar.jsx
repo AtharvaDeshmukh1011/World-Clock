@@ -40,6 +40,7 @@ export default function ControlsBar({
         ))}
       </div>
 
+      {/* Tick jumps once per second; Smooth sweeps continuously. */}
       <div className="controls-bar__segmented" role="radiogroup" aria-label="Second hand animation">
         {ANIMATION_OPTIONS.map((opt) => (
           <button
