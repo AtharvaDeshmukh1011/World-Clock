@@ -24,6 +24,7 @@ export default function ControlsBar({
         {theme === 'light' ? 'Dark mode' : 'Light mode'}
       </button>
 
+      {/* 12h / 24h display for every digital clock. */}
       <div className="controls-bar__segmented" role="radiogroup" aria-label="Time format">
         {HOUR_CYCLES.map((value) => (
           <button
