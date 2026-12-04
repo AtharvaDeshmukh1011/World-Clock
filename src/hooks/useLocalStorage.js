@@ -23,5 +23,6 @@ export function useLocalStorage(key, initialValue) {
     }
   }, [key, value])
 
+  // Same shape as useState, so it can be swapped in directly.
   return [value, setValue]
 }
