@@ -35,6 +35,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Bangkok', label: 'Bangkok' },
   { timeZone: 'Asia/Jakarta', label: 'Jakarta' },
   { timeZone: 'Asia/Singapore', label: 'Singapore' },
+  { timeZone: 'Asia/Kuala_Lumpur', label: 'Kuala Lumpur' },
   { timeZone: 'Asia/Hong_Kong', label: 'Hong Kong' },
   { timeZone: 'Asia/Manila', label: 'Manila' },
   { timeZone: 'Asia/Shanghai', label: 'Shanghai' },
