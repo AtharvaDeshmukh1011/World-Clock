@@ -77,6 +77,11 @@ action has a screen-reader label. Motion is reduced when the system asks for it.
 Any modern evergreen browser. Older browsers without `Intl.supportedValuesOf`
 fall back to a curated list of common timezones.
 
+## Timezone data
+
+Timezone and daylight-saving rules come from the browser's built-in data, so
+they stay current as the browser updates. No timezone database is bundled.
+
 ## Troubleshooting
 
 - **No alarm sound:** click or press a key on the page once, then try again.
