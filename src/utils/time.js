@@ -29,6 +29,7 @@ export function getZonedParts(date, timeZone) {
   const parts = getFormatter(timeZone).formatToParts(date)
   const map = {}
   for (const part of parts) {
+    // Skip separators such as ':' and '/'.
     if (part.type !== 'literal') map[part.type] = part.value
   }
   return {
