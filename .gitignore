@@ -10,6 +10,7 @@ npm-debug.log*
 *.log
 .eslintcache
 *.swp
+*.zip
 
 # Editor / OS files
 .vscode/*
