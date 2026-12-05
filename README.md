@@ -99,6 +99,11 @@ they stay current as the browser updates. No timezone database is bundled.
 - Drag to reorder clocks
 - Repeat alarms on chosen weekdays
 
+## Contributing
+
+Open an issue or pull request. Keep changes small and run `npm run build`
+before submitting.
+
 ## Author
 
 Atharva Deshmukh
