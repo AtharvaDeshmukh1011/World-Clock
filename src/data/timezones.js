@@ -37,6 +37,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Africa/Cairo', label: 'Cairo' },
   { timeZone: 'Africa/Nairobi', label: 'Nairobi' },
   { timeZone: 'Africa/Lagos', label: 'Lagos' },
+  { timeZone: 'Africa/Casablanca', label: 'Casablanca' },
   { timeZone: 'Africa/Johannesburg', label: 'Johannesburg' },
   { timeZone: 'Asia/Dubai', label: 'Dubai' },
   { timeZone: 'Asia/Karachi', label: 'Karachi' },
