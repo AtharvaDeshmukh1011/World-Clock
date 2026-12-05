@@ -29,6 +29,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Europe/Zurich', label: 'Zurich' },
   { timeZone: 'Europe/Warsaw', label: 'Warsaw' },
   { timeZone: 'Europe/Athens', label: 'Athens' },
+  { timeZone: 'Europe/Helsinki', label: 'Helsinki' },
   { timeZone: 'Europe/Istanbul', label: 'Istanbul' },
   { timeZone: 'Europe/Moscow', label: 'Moscow' },
   { timeZone: 'Asia/Riyadh', label: 'Riyadh' },
