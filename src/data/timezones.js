@@ -44,6 +44,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Dubai', label: 'Dubai' },
   { timeZone: 'Asia/Qatar', label: 'Doha' },
   { timeZone: 'Asia/Karachi', label: 'Karachi' },
+  { timeZone: 'Asia/Tashkent', label: 'Tashkent' },
   { timeZone: 'Asia/Kolkata', label: 'Mumbai / Delhi' },
   { timeZone: 'Asia/Kathmandu', label: 'Kathmandu' },
   { timeZone: 'Asia/Colombo', label: 'Colombo' },
