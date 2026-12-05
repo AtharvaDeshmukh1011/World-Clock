@@ -51,6 +51,7 @@ export function getUtcOffsetLabel(date, timeZone) {
     timeZoneName: 'shortOffset',
   })
   const part = formatter.formatToParts(date).find((p) => p.type === 'timeZoneName')
+  // Intl gives 'GMT+5:30'; show 'UTC+5:30' instead.
   return part ? part.value.replace('GMT', 'UTC') : ''
 }
 
