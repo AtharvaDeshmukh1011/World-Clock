@@ -42,6 +42,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Africa/Accra', label: 'Accra' },
   { timeZone: 'Africa/Johannesburg', label: 'Johannesburg' },
   { timeZone: 'Asia/Dubai', label: 'Dubai' },
+  { timeZone: 'Asia/Qatar', label: 'Doha' },
   { timeZone: 'Asia/Karachi', label: 'Karachi' },
   { timeZone: 'Asia/Kolkata', label: 'Mumbai / Delhi' },
   { timeZone: 'Asia/Kathmandu', label: 'Kathmandu' },
