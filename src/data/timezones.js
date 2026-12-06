@@ -91,6 +91,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Australia/Adelaide', label: 'Adelaide' },
   { timeZone: 'Australia/Darwin', label: 'Darwin' },
   { timeZone: 'Australia/Brisbane', label: 'Brisbane' },
+  { timeZone: 'Pacific/Guam', label: 'Guam' },
   { timeZone: 'Australia/Sydney', label: 'Sydney' },
   { timeZone: 'Australia/Melbourne', label: 'Melbourne' },
   { timeZone: 'Australia/Hobart', label: 'Hobart' },
