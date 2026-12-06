@@ -93,6 +93,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Australia/Brisbane', label: 'Brisbane' },
   { timeZone: 'Australia/Sydney', label: 'Sydney' },
   { timeZone: 'Australia/Melbourne', label: 'Melbourne' },
+  { timeZone: 'Australia/Hobart', label: 'Hobart' },
   { timeZone: 'Pacific/Auckland', label: 'Auckland' },
   { timeZone: 'Pacific/Fiji', label: 'Fiji' },
 ]
