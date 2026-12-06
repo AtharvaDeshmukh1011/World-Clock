@@ -48,6 +48,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Europe/Moscow', label: 'Moscow' },
   { timeZone: 'Asia/Riyadh', label: 'Riyadh' },
   { timeZone: 'Asia/Baghdad', label: 'Baghdad' },
+  { timeZone: 'Asia/Kuwait', label: 'Kuwait City' },
   { timeZone: 'Asia/Tehran', label: 'Tehran' },
   { timeZone: 'Africa/Cairo', label: 'Cairo' },
   { timeZone: 'Africa/Khartoum', label: 'Khartoum' },
