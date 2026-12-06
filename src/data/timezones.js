@@ -97,6 +97,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Australia/Hobart', label: 'Hobart' },
   { timeZone: 'Pacific/Auckland', label: 'Auckland' },
   { timeZone: 'Pacific/Fiji', label: 'Fiji' },
+  { timeZone: 'Pacific/Tongatapu', label: 'Tonga' },
 ]
 
 // e.g. 'America/New_York' -> 'New York'
