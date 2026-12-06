@@ -73,6 +73,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Kathmandu', label: 'Kathmandu' },
   { timeZone: 'Asia/Colombo', label: 'Colombo' },
   { timeZone: 'Asia/Dhaka', label: 'Dhaka' },
+  { timeZone: 'Asia/Novosibirsk', label: 'Novosibirsk' },
   { timeZone: 'Asia/Bangkok', label: 'Bangkok' },
   { timeZone: 'Asia/Ho_Chi_Minh', label: 'Ho Chi Minh City' },
   { timeZone: 'Asia/Jakarta', label: 'Jakarta' },
