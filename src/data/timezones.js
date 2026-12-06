@@ -20,6 +20,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Argentina/Buenos_Aires', label: 'Buenos Aires' },
   { timeZone: 'Atlantic/Reykjavik', label: 'Reykjavik' },
   { timeZone: 'Atlantic/Azores', label: 'Azores' },
+  { timeZone: 'Atlantic/Cape_Verde', label: 'Cape Verde' },
   { timeZone: 'Europe/London', label: 'London' },
   { timeZone: 'Europe/Lisbon', label: 'Lisbon' },
   { timeZone: 'Europe/Dublin', label: 'Dublin' },
