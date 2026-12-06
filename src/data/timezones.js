@@ -48,6 +48,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Riyadh', label: 'Riyadh' },
   { timeZone: 'Asia/Tehran', label: 'Tehran' },
   { timeZone: 'Africa/Cairo', label: 'Cairo' },
+  { timeZone: 'Africa/Khartoum', label: 'Khartoum' },
   { timeZone: 'Africa/Nairobi', label: 'Nairobi' },
   { timeZone: 'Africa/Addis_Ababa', label: 'Addis Ababa' },
   { timeZone: 'Africa/Lagos', label: 'Lagos' },
