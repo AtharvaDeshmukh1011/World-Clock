@@ -50,6 +50,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Baghdad', label: 'Baghdad' },
   { timeZone: 'Asia/Kuwait', label: 'Kuwait City' },
   { timeZone: 'Asia/Tehran', label: 'Tehran' },
+  { timeZone: 'Asia/Kabul', label: 'Kabul' },
   { timeZone: 'Africa/Cairo', label: 'Cairo' },
   { timeZone: 'Africa/Khartoum', label: 'Khartoum' },
   { timeZone: 'Africa/Nairobi', label: 'Nairobi' },
