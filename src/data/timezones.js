@@ -86,6 +86,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'Asia/Ulaanbaatar', label: 'Ulaanbaatar' },
   { timeZone: 'Asia/Tokyo', label: 'Tokyo' },
   { timeZone: 'Asia/Seoul', label: 'Seoul' },
+  { timeZone: 'Asia/Vladivostok', label: 'Vladivostok' },
   { timeZone: 'Australia/Perth', label: 'Perth' },
   { timeZone: 'Australia/Adelaide', label: 'Adelaide' },
   { timeZone: 'Australia/Darwin', label: 'Darwin' },
