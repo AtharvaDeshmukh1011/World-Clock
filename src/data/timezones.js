@@ -16,6 +16,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Bogota', label: 'Bogotá' },
   { timeZone: 'America/Panama', label: 'Panama' },
   { timeZone: 'America/Santiago', label: 'Santiago' },
+  { timeZone: 'America/Caracas', label: 'Caracas' },
   { timeZone: 'America/New_York', label: 'New York' },
   { timeZone: 'America/Toronto', label: 'Toronto' },
   { timeZone: 'America/Halifax', label: 'Halifax' },
