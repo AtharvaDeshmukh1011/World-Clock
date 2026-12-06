@@ -10,6 +10,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Phoenix', label: 'Phoenix' },
   { timeZone: 'America/Chicago', label: 'Chicago' },
   { timeZone: 'America/Mexico_City', label: 'Mexico City' },
+  { timeZone: 'America/Havana', label: 'Havana' },
   { timeZone: 'America/Lima', label: 'Lima' },
   { timeZone: 'America/Bogota', label: 'Bogotá' },
   { timeZone: 'America/Santiago', label: 'Santiago' },
