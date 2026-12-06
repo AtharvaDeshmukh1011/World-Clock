@@ -22,6 +22,7 @@ export const CURATED_TIMEZONES = [
   { timeZone: 'America/Halifax', label: 'Halifax' },
   { timeZone: 'America/Sao_Paulo', label: 'São Paulo' },
   { timeZone: 'America/Argentina/Buenos_Aires', label: 'Buenos Aires' },
+  { timeZone: 'America/Montevideo', label: 'Montevideo' },
   { timeZone: 'Atlantic/Reykjavik', label: 'Reykjavik' },
   { timeZone: 'Atlantic/Azores', label: 'Azores' },
   { timeZone: 'Atlantic/Cape_Verde', label: 'Cape Verde' },
