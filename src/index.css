@@ -96,7 +96,7 @@ select {
   box-shadow: var(--shadow);
 }
 
-/* Pill-shaped option group */
+/* Rounded group of option buttons */
 .controls-bar__segmented {
   display: inline-flex;
   background: var(--surface);
@@ -433,7 +433,7 @@ section h2 {
   color: var(--danger);
 }
 
-/* On/off switch */
+/* On/off checkbox and label */
 .alarm-item__toggle {
   display: flex;
   align-items: center;
