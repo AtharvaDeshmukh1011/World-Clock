@@ -169,6 +169,7 @@ section h2 {
   box-shadow: var(--shadow);
 }
 
+/* City name */
 .clock-card__title {
   margin: 0;
   font-size: 1rem;
