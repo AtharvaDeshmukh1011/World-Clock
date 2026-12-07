@@ -176,6 +176,7 @@ section h2 {
   text-align: center;
 }
 
+/* Zone abbreviation and UTC offset */
 .clock-card__meta {
   margin: 0;
   font-size: 0.85rem;
