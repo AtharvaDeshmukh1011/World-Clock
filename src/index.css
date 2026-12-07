@@ -96,6 +96,7 @@ select {
   box-shadow: var(--shadow);
 }
 
+/* Pill-shaped option group */
 .controls-bar__segmented {
   display: inline-flex;
   background: var(--surface);
