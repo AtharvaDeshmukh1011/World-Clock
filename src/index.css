@@ -199,6 +199,7 @@ section h2 {
   font-size: 16px;
 }
 
+/* Remove button hover state */
 .clock-card__remove:hover {
   color: var(--danger);
   border-color: var(--danger);
