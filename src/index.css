@@ -463,6 +463,7 @@ section h2 {
   }
 }
 
+/* Turn off motion when the system asks for it */
 @media (prefers-reduced-motion: reduce) {
   .alarm-item--firing,
   .alarm-banner__item {
