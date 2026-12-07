@@ -474,6 +474,7 @@ section h2 {
   }
 }
 
+/* Small screens */
 @media (max-width: 480px) {
   .controls-bar {
     flex-direction: column;
