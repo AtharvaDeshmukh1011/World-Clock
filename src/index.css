@@ -218,6 +218,7 @@ section h2 {
   stroke-width: 0.6;
 }
 
+/* Thicker hour marks */
 .analog-clock__tick--hour {
   stroke: var(--text);
   stroke-width: 1.1;
