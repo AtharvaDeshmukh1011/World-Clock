@@ -74,6 +74,7 @@ select {
   color: var(--text-muted);
 }
 
+/* Display settings bar */
 .controls-bar {
   display: flex;
   flex-wrap: wrap;
