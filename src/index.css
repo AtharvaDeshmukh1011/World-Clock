@@ -271,6 +271,7 @@ section h2 {
   background: var(--surface);
 }
 
+/* Search results dropdown */
 .tz-selector__results {
   position: absolute;
   z-index: 10;
