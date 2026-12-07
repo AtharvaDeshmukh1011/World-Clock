@@ -433,6 +433,7 @@ section h2 {
   color: var(--danger);
 }
 
+/* On/off switch */
 .alarm-item__toggle {
   display: flex;
   align-items: center;
