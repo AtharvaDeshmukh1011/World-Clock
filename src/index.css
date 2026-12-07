@@ -327,6 +327,7 @@ section h2 {
   background: var(--surface-alt);
 }
 
+/* IANA id shown next to each result */
 .tz-selector__zone-id {
   color: var(--text-muted);
   font-size: 0.8rem;
