@@ -372,6 +372,7 @@ section h2 {
   background: var(--surface-alt);
 }
 
+/* Highlight for a ringing alarm */
 .alarm-item--firing {
   border-color: var(--danger);
   animation: pulse 1s ease-in-out infinite;
