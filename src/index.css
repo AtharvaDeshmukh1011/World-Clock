@@ -326,6 +326,7 @@ section h2 {
   box-shadow: var(--shadow);
 }
 
+/* Add-alarm form */
 .alarm-form {
   display: flex;
   flex-wrap: wrap;
