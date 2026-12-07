@@ -150,6 +150,7 @@ section h2 {
   gap: 18px;
 }
 
+/* Clock card */
 .clock-card {
   position: relative;
   background: var(--surface);
