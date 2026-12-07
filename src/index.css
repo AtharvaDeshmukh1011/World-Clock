@@ -402,6 +402,7 @@ section h2 {
   flex-wrap: wrap;
 }
 
+/* Alarm time */
 .alarm-item__time {
   font-variant-numeric: tabular-nums;
   font-weight: 700;
