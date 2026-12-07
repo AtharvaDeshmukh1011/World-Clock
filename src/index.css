@@ -452,6 +452,7 @@ section h2 {
   cursor: pointer;
 }
 
+/* Pulse animation for ringing alarms */
 @keyframes pulse {
   0%,
   100% {
