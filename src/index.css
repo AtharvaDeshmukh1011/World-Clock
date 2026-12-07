@@ -115,6 +115,7 @@ select {
   color: var(--accent-contrast);
 }
 
+/* Main content area */
 .app__main {
   display: grid;
   gap: 32px;
