@@ -121,6 +121,7 @@ select {
   gap: 32px;
 }
 
+/* Section headings */
 section h2 {
   margin: 0 0 14px;
   font-size: 1.3rem;
