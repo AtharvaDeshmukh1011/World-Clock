@@ -450,6 +450,7 @@ section h2 {
   margin-bottom: 16px;
 }
 
+/* One ringing alarm in the banner */
 .alarm-banner__item {
   display: flex;
   justify-content: space-between;
