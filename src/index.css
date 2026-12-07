@@ -239,6 +239,7 @@ section h2 {
   stroke-width: 2;
 }
 
+/* Thin accent-colored second hand */
 .analog-clock__hand--second {
   stroke: var(--accent);
   stroke-width: 1;
