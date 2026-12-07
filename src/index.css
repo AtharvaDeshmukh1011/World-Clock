@@ -127,6 +127,7 @@ section h2 {
   font-size: 1.3rem;
 }
 
+/* World clock section */
 .world-clock__toolbar {
   display: flex;
   flex-wrap: wrap;
