@@ -176,6 +176,7 @@ section h2 {
   color: var(--text-muted);
 }
 
+/* Remove button in the card corner */
 .clock-card__remove {
   position: absolute;
   top: 8px;
