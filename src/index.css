@@ -423,6 +423,7 @@ section h2 {
   color: var(--text-muted);
 }
 
+/* Banner shown while alarms ring */
 .alarm-banner {
   display: flex;
   flex-direction: column;
