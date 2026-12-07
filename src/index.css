@@ -114,6 +114,7 @@ select {
   color: var(--text-muted);
 }
 
+/* Selected option */
 .controls-bar__segmented button.is-active {
   background: var(--accent);
   color: var(--accent-contrast);
