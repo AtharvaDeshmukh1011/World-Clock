@@ -212,6 +212,7 @@ section h2 {
   stroke-width: 1.5;
 }
 
+/* Minute marks */
 .analog-clock__tick {
   stroke: var(--text-muted);
   stroke-width: 0.6;
