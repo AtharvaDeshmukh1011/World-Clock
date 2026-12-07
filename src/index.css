@@ -64,6 +64,7 @@ select {
   margin-bottom: 20px;
 }
 
+/* Page title */
 .app-header h1 {
   margin: 0 0 4px;
   font-size: clamp(1.6rem, 3vw, 2.2rem);
