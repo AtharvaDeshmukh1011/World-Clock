@@ -265,6 +265,7 @@ section h2 {
   letter-spacing: 0.5px;
 }
 
+/* Date under the time */
 .digital-clock__date {
   font-size: 0.8rem;
   color: var(--text-muted);
