@@ -365,6 +365,7 @@ section h2 {
   background: var(--surface-alt);
 }
 
+/* Add Alarm button */
 .alarm-form button {
   padding: 8px 16px;
   border-radius: 8px;
