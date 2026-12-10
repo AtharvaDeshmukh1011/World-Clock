@@ -248,6 +248,7 @@ section h2 {
   stroke-width: 1;
 }
 
+/* Center cap over the hands */
 .analog-clock__pivot {
   fill: var(--accent);
 }
