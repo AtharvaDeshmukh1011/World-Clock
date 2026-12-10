@@ -308,6 +308,7 @@ section h2 {
   padding: 6px;
 }
 
+/* "No matches" message */
 .tz-selector__results--empty {
   padding: 10px 12px;
   color: var(--text-muted);
