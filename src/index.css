@@ -419,6 +419,7 @@ section h2 {
   font-size: 1.1rem;
 }
 
+/* Alarm timezone */
 .alarm-item__zone {
   color: var(--text-muted);
   font-size: 0.8rem;
