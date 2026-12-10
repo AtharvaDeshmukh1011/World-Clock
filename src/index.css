@@ -404,6 +404,7 @@ section h2 {
   animation: pulse 1s ease-in-out infinite;
 }
 
+/* Time, label and timezone */
 .alarm-item__info {
   display: flex;
   gap: 10px;
