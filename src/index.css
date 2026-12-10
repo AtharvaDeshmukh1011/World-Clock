@@ -432,6 +432,7 @@ section h2 {
   align-items: center;
 }
 
+/* Buttons in an alarm row */
 .alarm-item__actions button {
   border: 1px solid var(--border);
   background: var(--surface);
