@@ -106,6 +106,7 @@ select {
   box-shadow: var(--shadow);
 }
 
+/* Option buttons inside the group */
 .controls-bar__segmented button {
   border: none;
   background: transparent;
