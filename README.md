@@ -63,6 +63,7 @@ src/
 ## Tech stack
 
 - React 18 + Vite
+- Only two runtime dependencies: `react` and `react-dom`
 - Plain CSS (custom properties for theming)
 - `Intl.DateTimeFormat` / `Intl.supportedValuesOf` for all timezone math — no external date library
 - Web Audio API for alarm tones — with zero external audio sets
