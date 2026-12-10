@@ -230,6 +230,7 @@ section h2 {
   stroke-linecap: round;
 }
 
+/* Hour hand */
 .analog-clock__hand--hour {
   stroke: var(--text);
   stroke-width: 3;
