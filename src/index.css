@@ -236,6 +236,7 @@ section h2 {
   stroke-width: 3;
 }
 
+/* Minute hand */
 .analog-clock__hand--minute {
   stroke: var(--text);
   stroke-width: 2;
