@@ -329,6 +329,7 @@ section h2 {
   cursor: pointer;
 }
 
+/* Search result hover state */
 .tz-selector__results button:hover {
   background: var(--surface-alt);
 }
