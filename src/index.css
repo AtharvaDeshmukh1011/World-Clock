@@ -315,6 +315,7 @@ section h2 {
   font-size: 0.9rem;
 }
 
+/* One search result row */
 .tz-selector__results button {
   width: 100%;
   display: flex;
