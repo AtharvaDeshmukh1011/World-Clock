@@ -441,6 +441,7 @@ section h2 {
   cursor: pointer;
 }
 
+/* Dismiss button for a ringing alarm */
 .alarm-item__dismiss {
   border-color: var(--danger) !important;
   color: var(--danger);
