@@ -425,6 +425,7 @@ section h2 {
   font-size: 0.8rem;
 }
 
+/* Buttons on the right of an alarm row */
 .alarm-item__actions {
   display: flex;
   gap: 8px;
